@@ -69,6 +69,7 @@ I build research software connecting **human movement, robotic perception and ph
 
 ### Selected publications
 
+- **Constraint-Aware Occupancy Map Abstraction for Lightweight Path Planning in Hazardous Environments** — Batty, West, Caliskanelli, Gianni &amp; Paoletti. Applied Sciences, 2026, 16(22), 11428. [Paper](https://www.mdpi.com/2076-3417/16/22/11428) · [DOI](https://doi.org/10.3390/app162211428)
 - **Real-World Testing of Ultrasonic Beacons for Mobile Robot Radiation Emulation** — Batty, West, Caliskanelli &amp; Paoletti. TAROS 2024. [Paper](https://doi.org/10.1007/978-3-031-72059-8_26)
 - **Occupancy Map Abstraction for Higher Level Mission Planning of Autonomous Robotic Exploration in Hazardous Nuclear Environments** — Batty, Manes, West, Patel, Caliskanelli &amp; Paoletti. TAROS 2023. [Paper](https://doi.org/10.1007/978-3-031-43360-3_7)
 
